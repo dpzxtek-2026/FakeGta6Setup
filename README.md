@@ -4,10 +4,8 @@
 > IF YOU'RE NOT SURE, PLEASE DON'T TEST IT!  
 > **Press `ESC` at any time to close the software.**
 
-*(Plaats hier je screenshots door ze direct in de GitHub-editor te plakken)*
-
 ## About
-A harmless parody installer by **DPZXTEK SOFTWARE** that pretends to download 160 GB in 7 seconds from a tiny file.
+A harmless parody installer by **DPZXTEK SOFTWARE** that pretends to download 160 GB in 7 seconds from a tiny file and lets you see a fake Windows BSOD! **Press `ESC` to close!**
 
 ---
 
