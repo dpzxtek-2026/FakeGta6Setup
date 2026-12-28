@@ -2,7 +2,8 @@
 
 > **⚠️ DISCLAIMER:** THIS IS 100% HARMLESS PRANK SOFTWARE!  
 > IF YOU'RE NOT SURE, PLEASE DON'T TEST IT!  
-> **Press `ESC` at any time to close the software.**
+> **Press `ESC` at any time to close the software.**  
+> **LIABILITY NOTICE:** DPZXTEK SOFTWARE is not responsible for any damage, data loss (e.g., unsaved work during the fake BSOD), or issues caused by using this software or modified third-party versions of it. Use at your own risk!
 
 ## About
 A harmless parody installer by **DPZXTEK SOFTWARE** that pretends to download 160 GB in 7 seconds from a tiny file and lets you see a fake Windows BSOD! **Press `ESC` to close!**
